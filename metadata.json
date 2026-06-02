@@ -1,0 +1,6 @@
+{
+  "name": "Stock Market Advisor",
+  "description": "Stock tracking application with interactive pie charts, dynamic graphs, personalized investment reports, automated transaction simulation, customer support, and biometrically secured portfolio protection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
